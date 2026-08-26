@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konexa Tech | Cámaras de Seguridad, Videovigilancia</title>
+<meta name="description" content="Konexa Tech: instalación profesional de cámaras de seguridad, videovigilancia IP, alarmas, control de acceso y redes para hogares, negocios e industrias. Cotiza en minutos.">
+<meta name="keywords" content="cámaras de seguridad, videovigilancia, CCTV, control de acceso, alarmas, redes empresariales, cableado estructurado, DVR, NVR, seguridad electrónica">
+<meta name="author" content="Konexa Tech">
+<link rel="canonical" href="https://www.konexatech.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Konexa Tech | Protegemos lo que más importa">
+<meta property="og:description" content="Instalación profesional de cámaras de seguridad, videovigilancia IP, alarmas y control de acceso para hogares y empresas.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=1200&auto=format&fit=crop">
+<meta property="og:url" content="https://www.konexatech.com/">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Konexa Tech | Protegemos lo que más importa">
+<meta name="twitter:description" content="Cámaras de seguridad, videovigilancia IP, alarmas y control de acceso para hogares y empresas.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=1200&auto=format&fit=crop">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230A2540'/%3E%3Ccircle cx='50' cy='50' r='20' fill='none' stroke='%2300C2FF' stroke-width='6'/%3E%3Ccircle cx='50' cy='50' r='6' fill='%2300C2FF'/%3E%3C/svg%3E">
+
+<!-- Schema.org LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Konexa Tech",
+  "image": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=1200&auto=format&fit=crop",
+  "@id": "https://www.konexatech.com/",
+  "url": "https://www.konexatech.com/",
+  "telephone": "+52-999-123-4567",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Tecnológico 450, Col. Centro",
+    "addressLocality": "Mérida",
+    "addressRegion": "Yucatán",
+    "postalCode": "97000",
+    "addressCountry": "MX"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 20.9673, "longitude": -89.5926 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "09:00", "closes": "19:00"
+  },{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Saturday"],
+    "opens": "09:00", "closes": "14:00"
+  }],
+  "sameAs": [
+    "https://www.facebook.com/konexatech",
+    "https://www.instagram.com/konexatech",
+    "https://www.tiktok.com/@konexatech"
+  ]
+}
+</script>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { DEFAULT:'#0A2540', 50:'#E9EEF3', 100:'#C7D3E0', 300:'#5C7C9E', 500:'#0A2540', 700:'#071A2E', 900:'#050F1C' },
+          cyan: { DEFAULT:'#00C2FF', 400:'#33CFFF', 600:'#009DCF' },
+          ink: '#060B14'
+        },
+        fontFamily: {
+          sans: ['Poppins','sans-serif'],
+          mono: ['Space Mono','monospace']
+        },
+        boxShadow: {
+          'soft': '0 20px 60px -15px rgba(10,37,64,0.35)',
+          'glow': '0 0 0 1px rgba(0,194,255,0.25), 0 0 40px rgba(0,194,255,0.15)'
+        }
+      }
+    }
+  }
+</script>
+
+<!-- AOS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-ink text-white antialiased">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="fixed top-0 left-0 right-0 z-40 bg-black/80 backdrop-blur-sm">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-2 flex items-center justify-between">
+
+    <a href="#hero" class="flex items-center gap-2 md:gap-3 group shrink-0">
+    <span class="relative w-16 h-16 md:w-20 md:h-20 flex items-center justify-center">
+        <img
+            src="img/logo2.png"
+            alt="Konexa Tech Logo"
+            class="w-full h-full object-contain transition-transform duration-300 group-hover:scale-110"
+        >
+    </span>
+
+    <!--span class="font-bold text-lg tracking-tight">
+        Konexa<span class="text-cyan">Tech</span>
+    </span-->
+</a>
+
+    <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-gray-300 text-sm font-medium">
+      <a href="#nosotros" class="nav-link hover:text-white transition">Nosotros</a>
+      <a href="#servicios" class="nav-link hover:text-white transition">Servicios</a>
+      <a href="#beneficios" class="nav-link hover:text-white transition">Beneficios</a>
+      <a href="#otrosservicios" class="nav-link hover:text-white transition">Otros Servicios</a>
+      <a href="#proceso" class="nav-link hover:text-white transition">Proceso</a>
+      <!--a href="#proyectos" class="nav-link hover:text-white transition">Proyectos</a-->
+      <a href="#faq" class="nav-link hover:text-white transition">FAQ</a>
+      <!--a href="#contacto" class="nav-link hover:text-white transition">Contacto</a-->
+    </nav>
+
+    <!--div shrink-0>
+      <a href="#cotizar" class="bg-cyan-400 text-black font-semibold px-5 py-2 rounded-full text-sm hover:bg-cyan-300 transition-colors">
+        Cotizar ahora</a>
+    </div-->
+
+    <button id="hamburger" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5">
+      <span class="bar bar1 w-6 h-0.5 bg-white block"></span>
+      <span class="bar bar2 w-6 h-0.5 bg-white block"></span>
+      <span class="bar bar3 w-6 h-0.5 bg-white block"></span>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="lg:hidden hidden bg-[#050B14]/98 backdrop-blur-xl border-t border-white/10">
+    <nav class="flex flex-col px-6 py-6 gap-5 text-white/85 text-base">
+      <a href="#nosotros" class="mobile-link">Nosotros</a>
+      <a href="#servicios" class="mobile-link">Servicios</a>
+      <a href="#beneficios" class="mobile-link">Beneficios</a>
+      <a href="#proceso" class="mobile-link">Proceso</a>
+      <!--a href="#proyectos" class="mobile-link">Proyectos</a-->
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="#contacto" class="mobile-link">Contacto</a>
+      <a href="#contacto" class="btn-primary text-center px-5 py-3 rounded-full mt-2">Cotizar ahora</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="relative min-h-screen flex items-center scan-frame">
+  <div class="absolute inset-0 -z-10">
+    <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=2000&auto=format&fit=crop"
+         alt="Cámara de seguridad profesional monitoreando una instalación"
+         class="w-full h-full object-cover opacity-45" loading="eager">
+    <div class="absolute inset-0 bg-gradient-to-b from-[#050B14]/70 via-[#050B14]/80 to-[#050B14]"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-[#050B14]/90 via-transparent to-[#050B14]/40"></div>
+  </div>
+
+  <div class="scan-line"></div>
+  <div class="corner border-t-2 border-l-2 top-24 left-4 md:left-10"></div>
+  <div class="corner border-t-2 border-r-2 top-24 right-4 md:right-10"></div>
+  <div class="corner border-b-2 border-l-2 bottom-10 left-4 md:left-10"></div>
+  <div class="corner border-b-2 border-r-2 bottom-10 right-4 md:right-10"></div>
+
+  <div class="max-w-7xl mx-auto px-5 md:px-8 pt-28 pb-20 w-full">
+    <div class="max-w-3xl">
+      <div class="flex items-center gap-2 mb-6" data-aos="fade-up">
+        <span class="rec-dot"></span>
+        <span class="eyebrow uppercase text-cyan/90">Monitoreo en vivo · Lo más avanzado en tecnología.</span>
+      </div>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-[1.08] tracking-tight" data-aos="fade-up" data-aos-delay="80">
+        Tecnología que vigila. <span class="text-cyan">Redes que conectan.</span>
+      </h1>
+      <p class="mt-6 text-base sm:text-lg text-white/70 max-w-xl leading-relaxed" data-aos="fade-up" data-aos-delay="160">
+        Soluciones profesionales de cámaras de seguridad y redes para hogares, negocios y empresas. Equipos de calidad,
+        asesoría especializada y tecnología confiable para mantener tu propiedad protegida y siempre conectada.
+      <div class="mt-9 flex flex-col sm:flex-row gap-4" data-aos="fade-up" data-aos-delay="240">
+        <a href="#contacto" class="btn-primary text-center px-7 py-4 rounded-full font-semibold">
+          <i class="fa-solid fa-file-invoice mr-2"></i>Solicitar Cotización
+        </a>
+        <a href="https://wa.me/529991234567" target="_blank" rel="noopener" class="btn-outline text-center px-7 py-4 rounded-full font-semibold">
+          <i class="fa-brands fa-whatsapp mr-2 text-[#25D366]"></i>Contactar por WhatsApp
+        </a>
+      </div>
+
+      <!--div class="mt-14 grid grid-cols-3 max-w-md gap-6" data-aos="fade-up" data-aos-delay="320">
+        <div>
+          <div class="counter text-3xl font-bold text-cyan"><span data-target="12">0</span>+</div>
+          <div class="text-xs text-white/55 mt-1">Años de experiencia</div>
+        </div>
+        <div>
+          <div class="counter text-3xl font-bold text-cyan"><span data-target="850">0</span>+</div>
+          <div class="text-xs text-white/55 mt-1">Proyectos instalados</div>
+        </div>
+        <div>
+          <div class="counter text-3xl font-bold text-cyan"><span data-target="24">0</span>/7</div>
+          <div class="text-xs text-white/55 mt-1">Monitoreo disponible</div>
+        </div>
+      </div-->
+    </div>
+  </div>
+
+  <a href="#nosotros" class="hidden md:flex absolute bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-2 text-white/40 text-xs">
+    <span class="eyebrow">Desplázate</span>
+    <i class="fa-solid fa-chevron-down animate-bounce"></i>
+  </a>
+</section>
+
+<!-- ============ ¿QUIÉNES SOMOS? ============ -->
+<section id="nosotros" class="relative py-24 md:py-32 bg-[#050B14]">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div data-aos="fade-right">
+      <span class="eyebrow uppercase text-cyan">Quiénes somos</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4 leading-tight">Cámaras y redes para proteger y mantener conectado lo que importa</h2>
+      <p class="mt-6 text-white/70 leading-relaxed">
+        En <strong class="text-white">Konexa Tech</strong> encontrarás cámaras de seguridad, videovigilancia y soluciones de redes para hogares, negocios y empresas.
+      <p class="mt-4 text-white/70 leading-relaxed">
+        Te ayudamos a elegir el equipo adecuado para cada espacio y necesidad, desde cámaras de alta resolución, visión nocturna, monitoreo desde celular y detección inteligente, hasta redes cableadas e inalámbricas diseñadas para ofrecer una conexión estable, segura y confiable.
+        No compres una cámara cualquiera ni instales una red improvisada. Obtén la solución adecuada para proteger, conectar y hacer crecer tu espacio.
+      </p>
+      <div class="mt-8 grid grid-cols-2 gap-5">
+        <!--div class="flex items-start gap-3">
+          <i class="fa-solid fa-user-shield text-cyan mt-1"></i>
+          <span class="text-sm text-white/75">Personal capacitado y certificado</span>
+        </div-->
+        <div class="flex items-start gap-3">
+          <i class="fa-solid fa-microchip text-cyan mt-1"></i>
+          <span class="text-sm text-white/75">Equipos de alta calidad</span>
+        </div>
+        <div class="flex items-start gap-3">
+          <i class="fa-solid fa-headset text-cyan mt-1"></i>
+          <span class="text-sm text-white/75">Atención personalizada</span>
+        </div>
+        <div class="flex items-start gap-3">
+          <i class="fa-solid fa-city text-cyan mt-1"></i>
+          <span class="text-sm text-white/75">Hogares, negocios e industrias</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative" data-aos="fade-left">
+      <div class="rounded-2xl overflow-hidden shadow-soft border border-white/10">
+        <img src="img/pictures/pic1.png" alt="Técnico de Konexa Tech instalando una cámara de seguridad" class="w-full h-[420px] object-cover" loading="lazy">
+      </div>
+      <div class="absolute -bottom-8 -left-6 md:-left-10 glass-card rounded-xl p-5 w-56 shadow-soft">
+        <div class="flex items-center gap-3">
+          <div class="icon-badge"><i class="fa-solid fa-award"></i></div>
+          <div>
+            <div class="font-bold text-sm">Garantía real</div>
+            <div class="text-xs text-white/55">En equipos e instalación</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section id="servicios" class="relative py-24 md:py-32 bg-navy-700/40 border-y border-white/5">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Servicios</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Soluciones completas de seguridad y tecnología</h2>
+      <p class="mt-4 text-white/65">Desde una cámara para tu hogar hasta la infraestructura completa de una planta industrial.</p>
+    </div>
+
+    <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Service card template x10 -->
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="0">
+        <div class="icon-badge"><i class="fa-solid fa-video"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Instalación de cámaras IP</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Sistemas en red de alta resolución con visión nocturna y acceso remoto desde cualquier lugar.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="80">
+        <div class="icon-badge"><i class="fa-solid fa-camera"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Cámaras HD</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Video de alta definición para identificar rostros, placas y detalles con total nitidez.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="160">
+        <div class="icon-badge"><i class="fa-solid fa-tv"></i></div>
+        <h3 class="font-semibold text-lg mt-5">CCTV</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Circuitos cerrados de televisión diseñados para cubrir cada punto crítico de tu propiedad.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="0">
+        <div class="icon-badge"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Videovigilancia remota</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Supervisa tu hogar o negocio en tiempo real desde tu celular, tablet o computadora.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+
+      <!--div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="80">
+        <div class="icon-badge"><i class="fa-solid fa-bell"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Alarmas</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Sistemas de detección de intrusión con notificaciones inmediatas ante cualquier evento.</p>
+        <a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a>
+      </div-->
+
+      <!--div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="160">
+        <div class="icon-badge"><i class="fa-solid fa-fingerprint"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Control de acceso</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Huella, tarjeta o reconocimiento facial para gestionar quién entra y a qué hora.</p>
+        <a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a>
+      </div-->
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="0">
+        <div class="icon-badge"><i class="fa-solid fa-network-wired"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Redes empresariales</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Infraestructura de red estable y segura para operaciones críticas de tu negocio.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="80">
+        <div class="icon-badge"><i class="fa-solid fa-ethernet"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Cableado estructurado</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Instalación ordenada y certificada de cableado para datos, voz y video.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="160">
+        <div class="icon-badge"><i class="fa-solid fa-server"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Configuración de DVR y NVR</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Configuración óptima de grabadores para máximo rendimiento y almacenamiento.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+
+      <div class="glass-card rounded-2xl p-7 sm:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="0">
+        <div class="icon-badge"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Mantenimiento preventivo</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Revisiones periódicas que garantizan que tu sistema funcione siempre al 100%.</p>
+        <!--a href="#contacto" class="inline-flex items-center gap-2 text-cyan text-sm font-medium mt-5 group">Más información <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a-->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFICIOS ============ -->
+<section id="beneficios" class="py-24 md:py-32 bg-[#050B14]">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Beneficios</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Por qué elegir Konexa Tech</h2>
+    </div>
+
+    <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="glass-card rounded-2xl p-6 flex items-start gap-4" data-aos="zoom-in" data-aos-delay="0">
+        <i class="fa-solid fa-circle-check text-cyan text-xl mt-1"></i>
+        <div><h4 class="font-semibold">Instalación Profesional</h4><p class="text-sm text-white/60 mt-1">Técnicos capacitados.</p></div>
+      </div>
+      <div class="glass-card rounded-2xl p-6 flex items-start gap-4" data-aos="zoom-in" data-aos-delay="60">
+        <i class="fa-solid fa-circle-check text-cyan text-xl mt-1"></i>
+        <div><h4 class="font-semibold">Equipos de Alta Calidad</h4><p class="text-sm text-white/60 mt-1">Marcas líderes reconocidas en la industria.</p></div>
+      </div>
+      <div class="glass-card rounded-2xl p-6 flex items-start gap-4" data-aos="zoom-in" data-aos-delay="120">
+        <i class="fa-solid fa-circle-check text-cyan text-xl mt-1"></i>
+        <div><h4 class="font-semibold">Monitoreo desde Celular</h4><p class="text-sm text-white/60 mt-1">Accede a tus cámaras desde cualquier lugar.</p></div>
+      </div>
+      <div class="glass-card rounded-2xl p-6 flex items-start gap-4" data-aos="zoom-in" data-aos-delay="0">
+        <i class="fa-solid fa-circle-check text-cyan text-xl mt-1"></i>
+        <div><h4 class="font-semibold">Garantía</h4><p class="text-sm text-white/60 mt-1">Respaldo en equipos e instalación.</p></div>
+      </div>
+      <div class="glass-card rounded-2xl p-6 flex items-start gap-4" data-aos="zoom-in" data-aos-delay="60">
+        <i class="fa-solid fa-circle-check text-cyan text-xl mt-1"></i>
+        <div><h4 class="font-semibold">Soporte Técnico</h4><p class="text-sm text-white/60 mt-1">Asistencia continua ante cualquier duda o falla.</p></div>
+      </div>
+      <div class="glass-card rounded-2xl p-6 flex items-start gap-4" data-aos="zoom-in" data-aos-delay="120">
+        <i class="fa-solid fa-circle-check text-cyan text-xl mt-1"></i>
+        <div><h4 class="font-semibold">Atención Personalizada</h4><p class="text-sm text-white/60 mt-1">Cada proyecto diseñado a tu medida.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--============= OTROS SERVICIOS ==============-->
+<section id="otrosservicios" class="relative py-24 md:py-32 bg-navy-700/40 border-y border-white/5">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Servicios</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Soluciones en cómputo</h2>
+      <p class="mt-4 text-white/65">soporte, mantenimiento y equipamiento completo para tu casa, oficina o empresa.</p>
+    </div>
+    <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 🔧 Mantenimiento y Soporte (original + ampliado) -->
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="80">
+        <div class="icon-badge"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Mantenimiento preventivo</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Limpieza interna y externa, revisión de componentes, ventilación y actualizaciones para alargar la vida útil de tus equipos.</p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="160">
+        <div class="icon-badge"><i class="fa-solid fa-hammer"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Mantenimiento correctivo y reparación</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Diagnóstico y reparación de fallas: equipos lentos, con virus, pantallas dañadas, problemas de arranque y más.</p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="0">
+        <div class="icon-badge"><i class="fa-solid fa-headset"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Soporte técnico presencial y remoto</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Instalación de sistemas operativos, programas, controladores, configuración de redes, impresoras y solución de problemas a distancia o en tu domicilio.</p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="80">
+        <div class="icon-badge"><i class="fa-solid fa-shield-virus"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Protección y optimización de equipos</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Eliminación de virus, malware, optimización de sistema, respaldo y recuperación de información importante.</p>
+      </div>
+
+      <!-- 💻 Venta de Equipos -->
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="160">
+        <div class="icon-badge"><i class="fa-solid fa-laptop"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Venta de equipos de cómputo</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Laptops, equipos de escritorio, estaciones de trabajo y equipos especializados adaptados a tu presupuesto y necesidades.</p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="0">
+        <div class="icon-badge"><i class="fa-solid fa-keyboard"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Accesorios y periféricos</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Monitores, teclados, mouses, impresoras, discos duros, memoria USB, componentes internos y mucho más.</p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7 sm:col-span-2 lg:col-span-3" data-aos="fade-up" data-aos-delay="80">
+        <div class="icon-badge"><i class="fa-solid fa-list-check"></i></div>
+        <h3 class="font-semibold text-lg mt-5">Asesoría personalizada y cotizaciones</h3>
+        <p class="text-sm text-white/60 mt-2 leading-relaxed">Te ayudamos a elegir el equipo ideal según tu uso, presupuesto y requerimientos. Cotizamos equipos nuevos, reparaciones y servicios sin compromiso.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO TRABAJAMOS ============ -->
+<section id="proceso" class="relative py-24 md:py-32 bg-navy-700/40 border-y border-white/5">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Cómo trabajamos</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Un proceso claro, de principio a fin</h2>
+    </div>
+
+    <div class="mt-16 relative">
+      <div class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px timeline-line"></div>
+      <div class="space-y-10 md:space-y-0">
+        <!-- items -->
+        <div class="md:grid md:grid-cols-2 md:gap-10 items-center" data-aos="fade-right">
+          <div class="md:text-right md:pr-12">
+            <span class="eyebrow text-cyan">01</span>
+            <h3 class="font-semibold text-lg mt-1">Solicita tu cotización</h3>
+            <p class="text-sm text-white/60 mt-2">Cuéntanos qué necesitas proteger y te respondemos el mismo día.</p>
+          </div>
+          <div class="hidden md:flex justify-start pl-12"><span class="timeline-dot"></span></div>
+        </div>
+
+        <div class="md:grid md:grid-cols-2 md:gap-10 items-center mt-10 md:mt-14" data-aos="fade-left">
+          <div class="hidden md:flex justify-end pr-12"><span class="timeline-dot"></span></div>
+          <div class="md:pl-12">
+            <span class="eyebrow text-cyan">02</span>
+            <h3 class="font-semibold text-lg mt-1">Visita técnica</h3>
+            <p class="text-sm text-white/60 mt-2">Evaluamos tu propiedad para diseñar la mejor solución posible.</p>
+          </div>
+        </div>
+
+        <div class="md:grid md:grid-cols-2 md:gap-10 items-center mt-10 md:mt-14" data-aos="fade-right">
+          <div class="md:text-right md:pr-12">
+            <span class="eyebrow text-cyan">03</span>
+            <h3 class="font-semibold text-lg mt-1">Instalación</h3>
+            <p class="text-sm text-white/60 mt-2">Nuestro equipo instala todo con orden, limpieza y precisión.</p>
+          </div>
+          <div class="hidden md:flex justify-start pl-12"><span class="timeline-dot"></span></div>
+        </div>
+
+        <div class="md:grid md:grid-cols-2 md:gap-10 items-center mt-10 md:mt-14" data-aos="fade-left">
+          <div class="hidden md:flex justify-end pr-12"><span class="timeline-dot"></span></div>
+          <div class="md:pl-12">
+            <span class="eyebrow text-cyan">04</span>
+            <h3 class="font-semibold text-lg mt-1">Configuración</h3>
+            <p class="text-sm text-white/60 mt-2">Ajustamos cada equipo y vinculamos tu app de monitoreo remoto.</p>
+          </div>
+        </div>
+
+        <div class="md:grid md:grid-cols-2 md:gap-10 items-center mt-10 md:mt-14" data-aos="fade-right">
+          <div class="md:text-right md:pr-12">
+            <span class="eyebrow text-cyan">05</span>
+            <h3 class="font-semibold text-lg mt-1">Capacitación</h3>
+            <p class="text-sm text-white/60 mt-2">Te enseñamos a usar tu sistema sin depender de nadie más.</p>
+          </div>
+          <div class="hidden md:flex justify-start pl-12"><span class="timeline-dot"></span></div>
+        </div>
+
+        <div class="md:grid md:grid-cols-2 md:gap-10 items-center mt-10 md:mt-14" data-aos="fade-left">
+          <div class="hidden md:flex justify-end pr-12"><span class="timeline-dot"></span></div>
+          <div class="md:pl-12">
+            <span class="eyebrow text-cyan">06</span>
+            <h3 class="font-semibold text-lg mt-1">Soporte</h3>
+            <p class="text-sm text-white/60 mt-2">Seguimos disponibles con soporte técnico y mantenimiento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYECTOS ============ -->
+<!--section id="proyectos" class="py-24 md:py-32 bg-[#050B14]">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Proyectos realizados</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Instalaciones en toda la región</h2>
+    </div>
+
+    <div class="masonry mt-16" data-aos="fade-up">
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=800&auto=format&fit=crop" alt="Instalación residencial de cámaras" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Residencial</div><div class="font-semibold">Casa Colonial · Centro</div></div></div>
+      </div>
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=800&auto=format&fit=crop" alt="Videovigilancia para oficina corporativa" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Oficina</div><div class="font-semibold">Torre Corporativa Norte</div></div></div>
+      </div>
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=800&auto=format&fit=crop" alt="Sistema de seguridad para negocio comercial" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Negocio</div><div class="font-semibold">Plaza Comercial Altabrisa</div></div></div>
+      </div>
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=800&auto=format&fit=crop&sat=-100" alt="CCTV instalado en bodega industrial" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Bodega</div><div class="font-semibold">Almacén Logístico Sur</div></div></div>
+      </div>
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop" alt="Control de acceso en planta industrial" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Industria</div><div class="font-semibold">Planta Industrial Poniente</div></div></div>
+      </div>
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?q=80&w=800&auto=format&fit=crop" alt="Videovigilancia en fraccionamiento residencial" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Residencial</div><div class="font-semibold">Fraccionamiento Las Palmas</div></div></div>
+      </div>
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1524230572899-a752b3835840?q=80&w=800&auto=format&fit=crop" alt="Cableado estructurado en oficina" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Oficina</div><div class="font-semibold">Coworking Distrito Tech</div></div></div>
+      </div>
+      <div class="masonry-item">
+        <img src="https://images.unsplash.com/photo-1580983230786-4fc44b271f5b?q=80&w=800&auto=format&fit=crop" alt="Alarma y monitoreo en negocio local" loading="lazy">
+        <div class="masonry-overlay"><div><div class="text-xs text-cyan eyebrow uppercase">Negocio</div><div class="font-semibold">Restaurante La Terraza</div></div></div>
+      </div>
+    </div>
+  </div>
+</section-->
+
+<!-- ============ TESTIMONIOS ============ -->
+<!--section class="py-24 md:py-32 bg-navy-700/40 border-y border-white/5">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Testimonios</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Confianza que hablan nuestros clientes</h2>
+    </div>
+
+    <div class="mt-16 grid md:grid-cols-3 gap-6">
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="0">
+        <div class="text-cyan text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-sm text-white/75 leading-relaxed">"El equipo de Konexa Tech instaló cámaras en toda mi casa en un solo día. Ahora puedo ver todo desde mi celular, incluso de viaje."</p>
+        <div class="mt-6 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-navy-500 flex items-center justify-center font-bold text-cyan">MR</div>
+          <div><div class="font-semibold text-sm">María Rodríguez</div><div class="text-xs text-white/50">Cliente residencial</div></div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-cyan text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-sm text-white/75 leading-relaxed">"Instalaron control de acceso y cámaras en nuestra bodega. Profesionales, puntuales y con un soporte técnico excelente."</p>
+        <div class="mt-6 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-navy-500 flex items-center justify-center font-bold text-cyan">JC</div>
+          <div><div class="font-semibold text-sm">Javier Castillo</div><div class="text-xs text-white/50">Gerente de operaciones</div></div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-cyan text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+        <p class="text-sm text-white/75 leading-relaxed">"Excelente relación calidad-precio. La cotización fue clara desde el inicio y el sistema funciona perfecto."</p>
+        <div class="mt-6 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-navy-500 flex items-center justify-center font-bold text-cyan">AL</div>
+          <div><div class="font-semibold text-sm">Ana López</div><div class="text-xs text-white/50">Dueña de negocio</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section-->
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="py-24 md:py-32 bg-[#050B14]">
+  <div class="max-w-4xl mx-auto px-5 md:px-8">
+    <div class="text-center" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Preguntas frecuentes</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Resolvemos tus dudas</h2>
+    </div>
+
+    <div class="mt-14 space-y-4">
+      <div class="glass-card rounded-xl overflow-hidden" data-aos="fade-up">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+          <span class="font-medium">¿Cuánto cuesta instalar cámaras?</span>
+          <i class="fa-solid fa-plus faq-icon transition"></i>
+        </button>
+        <div class="faq-panel px-5"><p class="text-sm text-white/65 pb-5 leading-relaxed">El costo depende del número de cámaras, resolución y complejidad de la instalación. Realizamos una visita técnica sin costo para darte una cotización exacta y sin sorpresas.</p></div>
+      </div>
+
+      <div class="glass-card rounded-xl overflow-hidden" data-aos="fade-up">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+          <span class="font-medium">¿Puedo verlas desde mi celular?</span>
+          <i class="fa-solid fa-plus faq-icon transition"></i>
+        </button>
+        <div class="faq-panel px-5"><p class="text-sm text-white/65 pb-5 leading-relaxed">Sí. Todos nuestros sistemas incluyen configuración de la app móvil correspondiente para que monitorees en vivo desde cualquier lugar con conexión a internet.</p></div>
+      </div>
+
+      <div class="glass-card rounded-xl overflow-hidden" data-aos="fade-up">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+          <span class="font-medium">¿Qué garantía ofrecen?</span>
+          <i class="fa-solid fa-plus faq-icon transition"></i>
+        </button>
+        <div class="faq-panel px-5"><p class="text-sm text-white/65 pb-5 leading-relaxed">Ofrecemos garantía en equipos según el fabricante y garantía propia sobre la mano de obra e instalación, con soporte técnico continuo.</p></div>
+      </div>
+
+      <div class="glass-card rounded-xl overflow-hidden" data-aos="fade-up">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+          <span class="font-medium">¿Trabajan en empresas?</span>
+          <i class="fa-solid fa-plus faq-icon transition"></i>
+        </button>
+        <div class="faq-panel px-5"><p class="text-sm text-white/65 pb-5 leading-relaxed">Sí, trabajamos con negocios, oficinas, bodegas e industrias, diseñando soluciones escalables para múltiples sucursales o instalaciones grandes.</p></div>
+      </div>
+
+      <div class="glass-card rounded-xl overflow-hidden" data-aos="fade-up">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+          <span class="font-medium">¿Instalan cámaras inalámbricas?</span>
+          <i class="fa-solid fa-plus faq-icon transition"></i>
+        </button>
+        <div class="faq-panel px-5"><p class="text-sm text-white/65 pb-5 leading-relaxed">Sí, contamos con opciones inalámbricas e híbridas, ideales para espacios donde el cableado es complicado o poco práctico.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" class="relative py-24 md:py-32 bg-navy-700/40 border-y border-white/5">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <span class="eyebrow uppercase text-cyan">Contacto</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-4">Hablemos de tu proyecto</h2>
+      <p class="mt-4 text-white/65">Cuéntanos qué necesitas y te respondemos con una propuesta a tu medida.</p>
+    </div>
+
+    <div class="mt-16 grid lg:grid-cols-5 gap-8">
+      <form id="contact-form" class="lg:col-span-3 glass-card rounded-2xl p-7 md:p-9 space-y-5" data-aos="fade-right">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="text-xs text-white/60 mb-2 block">Nombre</label>
+            <input required type="text" name="nombre" placeholder="Tu nombre completo" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm placeholder:text-white/30">
+          </div>
+          <div>
+            <label class="text-xs text-white/60 mb-2 block">Teléfono</label>
+            <input required type="tel" name="telefono" placeholder="999 123 4567" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm placeholder:text-white/30">
+          </div>
+        </div>
+        <div>
+          <label class="text-xs text-white/60 mb-2 block">Correo</label>
+          <input required type="email" name="correo" placeholder="tucorreo@ejemplo.com" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm placeholder:text-white/30">
+        </div>
+        <div>
+          <label class="text-xs text-white/60 mb-2 block">Mensaje</label>
+          <textarea required name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas proteger..." class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm placeholder:text-white/30"></textarea>
+        </div>
+        <button type="submit" class="btn-primary w-full py-4 rounded-full font-semibold">
+          <i class="fa-solid fa-paper-plane mr-2"></i>Enviar mensaje
+        </button>
+        <p id="form-success" class="hidden text-sm text-cyan text-center">¡Gracias! Tu mensaje fue enviado, te contactaremos pronto.</p>
+      </form>
+
+      <div class="lg:col-span-2 space-y-5" data-aos="fade-left">
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="icon-badge"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <div class="text-xs text-white/50">WhatsApp</div>
+            <a href="https://wa.me/529995872664" target="_blank" rel="noopener" class="font-medium hover:text-cyan transition">+52 999 587 2664</a>
+          </div>
+        </div>
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="icon-badge"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="text-xs text-white/50">Correo</div>
+            <a href="mailto:contacto@konexatech.com" class="font-medium hover:text-cyan transition">konexa.tech@outlook.com</a>
+          </div>
+        </div>
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="icon-badge"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="text-xs text-white/50">Dirección</div>
+            <p class="font-medium">Mérida, Yuc.</p>
+          </div>
+        </div>
+        <!--div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="icon-badge"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <div class="text-xs text-white/50">Horario</div>
+            <p class="font-medium">Lun–Vie 9:00–19:00 · Sáb 9:00–14:00</p>
+          </div>
+        </div-->
+
+        <div class="rounded-2xl overflow-hidden border border-white/10 h-48">
+          <iframe
+            title="Ubicación de Konexa Tech en Mérida"
+            src="https://www.google.com/maps?q=Merida,Yucatan,Mexico&output=embed"
+            class="w-full h-full grayscale contrast-125 opacity-90"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-[#050B14] border-t border-white/10 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid md:grid-cols-4 gap-10">
+      <div class="md:col-span-2">
+        <a href="#hero" class="flex items-center gap-2.5">
+          <!--span class="w-9 h-9 rounded-lg bg-navy-500 border border-cyan/40 flex items-center justify-center"><i class="fa-solid fa-shield-halved text-cyan text-base"></i></span-->
+          <span class="font-bold text-lg">Konexa<span class="text-cyan">Tech</span></span>
+        </a>
+        <p class="text-sm text-white/50 mt-4 max-w-sm leading-relaxed">Tus mejores aliados en seguridad y conectividad de redes.</p>
+        <div class="flex gap-3 mt-6">
+          <a href="https://facebook.com/konexatech" target="_blank" aria-label="Facebook" class="w-9 h-9 rounded-full border border-white/15 flex items-center justify-center hover:border-cyan hover:text-cyan transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+          <a href="https://instagram.com/somoskonexatech" target="_blank" aria-label="Instagram" class="w-9 h-9 rounded-full border border-white/15 flex items-center justify-center hover:border-cyan hover:text-cyan transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+          <!--a href="#" aria-label="TikTok" class="w-9 h-9 rounded-full border border-white/15 flex items-center justify-center hover:border-cyan hover:text-cyan transition"><i class="fa-brands fa-tiktok text-sm"></i></a-->
+          <a href="https://wa.me/529995872664" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full border border-white/15 flex items-center justify-center hover:border-cyan hover:text-cyan transition"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-sm mb-4">Navegación</h4>
+        <ul class="space-y-2.5 text-sm text-white/55">
+          <li><a href="#servicios" class="hover:text-cyan transition">Servicios</a></li>
+          <!--li><a href="#proyectos" class="hover:text-cyan transition">Proyectos</a></li-->
+          <li><a href="#faq" class="hover:text-cyan transition">Preguntas frecuentes</a></li>
+          <li><a href="#contacto" class="hover:text-cyan transition">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-sm mb-4">Legal</h4>
+        <ul class="space-y-2.5 text-sm text-white/55">
+          <li><a href="#" class="hover:text-cyan transition">Aviso de Privacidad</a></li>
+          <!--li><a href="#" class="hover:text-cyan transition">Política de Cookies</a></li>
+          <li><a href="#" class="hover:text-cyan transition">Términos y Condiciones</a></li-->
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/40">
+      <span>&copy; <span id="year"></span> Konexa Tech. Todos los derechos reservados.</span>
+      <span>“Soluciones profesionales en videovigilancia, cámaras de seguridad, redes y conectividad para hogares y empresas.”</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating buttons -->
+<a id="whatsapp-float" href="https://wa.me/529995872664" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="back-top" aria-label="Ir arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
